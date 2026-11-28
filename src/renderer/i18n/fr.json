@@ -1,0 +1,103 @@
+{
+  "app": { "name": "EspressoShot", "subtitle": "Gestion Café · hors ligne" },
+  "nav": {
+    "pos": "Caisse",
+    "products": "Produits",
+    "categories": "Catégories",
+    "orders": "Commandes",
+    "report": "Rapport du jour",
+    "settings": "Paramètres"
+  },
+  "common": {
+    "add": "Ajouter", "edit": "Modifier", "delete": "Supprimer", "save": "Enregistrer",
+    "cancel": "Annuler", "close": "Fermer", "confirm": "Confirmer", "search": "Rechercher",
+    "all": "Tous", "active": "Actif", "inactive": "Inactif", "loading": "Chargement…",
+    "none": "Aucun", "print": "Imprimer", "reprint": "Réimprimer", "view": "Voir",
+    "name": "Nom", "notes": "Note", "price": "Prix", "image": "Image", "category": "Catégorie",
+    "quantity": "Quantité", "total": "Total", "date": "Date", "number": "N°", "status": "Statut",
+    "actions": "Actions", "dh": "DH", "back": "Retour", "refresh": "Actualiser",
+    "export": "Exporter", "restore": "Restaurer", "test": "Tester", "language": "Langue",
+    "error": "Erreur", "success": "Succès", "yes": "Oui", "no": "Non", "optional": "facultatif",
+    "saved": "Enregistré avec succès", "deleted": "Supprimé", "created": "Créé", "updated": "Mis à jour"
+  },
+  "pos": {
+    "title": "Caisse", "subtitle": "Sélectionnez les produits et validez la commande",
+    "search": "Rechercher un produit…", "allCategories": "Toutes",
+    "cart": "Panier", "emptyCart": "Aucun produit dans le panier", "emptyCartHint": "Cliquez sur un produit pour l’ajouter",
+    "clear": "Vider", "note": "Note pour la commande", "notePlaceholder": "Ex : sans sucre, à emporter…",
+    "validate": "Valider & imprimer", "processing": "Traitement…",
+    "orderCreated": "Commande {{number}} enregistrée et ticket imprimé",
+    "orderSavedPrintFailed": "Commande {{number}} enregistrée — impression impossible, utilisez « Réimprimer » dans Commandes",
+    "noProducts": "Aucun produit. Ajoutez-en dans « Produits ».", "addFirst": "Ajouter un produit",
+    "itemsCount": "{{count}} article(s)", "remove": "Retirer",
+    "preview": "Aperçu du ticket", "previewTitle": "Aperçu avant impression",
+    "previewPrint": "Imprimer directement", "previewClose": "Fermer sans imprimer",
+    "previewDelete": "Annuler cette commande", "previewSaved": "Commande {{number}} enregistrée — non imprimée",
+    "previewPrintFail": "Commande enregistrée mais impression impossible : {{error}}"
+  },
+  "products": {
+    "title": "Produits", "subtitle": "Gérez le menu de votre café",
+    "new": "Nouveau produit", "edit": "Modifier le produit",
+    "nameFr": "Nom (français)", "nameAr": "Nom (arabe)",
+    "descFr": "Description (français)", "descAr": "Description (arabe)",
+    "price": "Prix (DH)", "category": "Catégorie", "noCategory": "Sans catégorie",
+    "image": "Photo du produit", "imageHint": "JPG, PNG ou WebP — redimensionné automatiquement",
+    "active": "Produit disponible", "search": "Rechercher un produit…",
+    "empty": "Aucun produit pour le moment",
+    "deleteTitle": "Supprimer le produit", "deleteMsg": "Supprimer « {{name}} » ? L’historique des commandes sera conservé.",
+    "deleteDone": "Produit désactivé", "hardDeleteDone": "Produit supprimé",
+    "unassigned": "Sans catégorie"
+  },
+  "categories": {
+    "title": "Catégories", "subtitle": "Organisez votre menu",
+    "new": "Nouvelle catégorie", "edit": "Modifier la catégorie",
+    "nameFr": "Nom (français)", "nameAr": "Nom (arabe)", "image": "Image / icône",
+    "sort": "Ordre d’affichage", "active": "Catégorie visible",
+    "productsCount": "{{count}} produit(s)", "empty": "Aucune catégorie pour le moment",
+    "deleteTitle": "Supprimer la catégorie",
+    "deleteMsgDeactivate": "« {{name}} » contient {{count}} produit(s). Que voulez-vous faire ?",
+    "deleteMsgSimple": "Supprimer la catégorie « {{name}} » ?",
+    "deactivate": "Désactiver (produits inclus)", "moveTo": "Déplacer les produits vers",
+    "moveAndDelete": "Déplacer et supprimer", "chooseTarget": "Choisissez une catégorie cible",
+    "deleted": "Catégorie supprimée", "deactivated": "Catégorie désactivée"
+  },
+  "orders": {
+    "title": "Commandes", "subtitle": "Historique et réimpression des tickets",
+    "from": "Du", "to": "Au", "search": "N° ou note…", "empty": "Aucune commande sur cette période",
+    "detail": "Détail de la commande", "items": "Articles", "payment": "Paiement",
+    "cash": "Espèces", "printed": "Imprimé", "notPrinted": "Non imprimé",
+    "note": "Note", "reprintOk": "Ticket réimprimé", "reprintFail": "Impression impossible",
+    "count": "{{count}} commande(s)", "totalPeriod": "Total période",
+    "cancel": "Annuler", "restore": "Rétablir", "delete": "Supprimer",
+    "cancelled": "Annulée", "cancelConfirm": "Annuler la commande {{number}} ? Elle ne sera plus comptée dans le rapport du jour.",
+    "deleteConfirm": "Supprimer définitivement la commande {{number}} ? Cette action est irréversible.",
+    "cancelDone": "Commande annulée", "restoreDone": "Commande rétablie", "deleteDone": "Commande supprimée",
+    "preview": "Aperçu du ticket", "hideCancelled": "Masquer les annulées"
+  },
+  "report": {
+    "title": "Rapport du jour", "subtitle": "Suivi de la caisse et des ventes",
+    "sales": "Ventes du jour", "orders": "Commandes", "average": "Panier moyen",
+    "cash": "Espèces", "top": "Produits les plus vendus", "hourly": "Ventes par heure",
+    "ordersList": "Commandes du jour", "noData": "Aucune vente pour cette date",
+    "print": "Imprimer le rapport", "printOk": "Rapport imprimé", "printFail": "Impression impossible",
+    "qty": "Qté", "today": "Aujourd’hui", "cancelled": "{{count}} commande(s) annulée(s) exclue(s)"
+  },
+  "settings": {
+    "title": "Paramètres", "subtitle": "Café, imprimante et sauvegardes",
+    "shopSection": "Informations du café", "shopName": "Nom du café", "address": "Adresse",
+    "phone": "Téléphone", "footer": "Message du ticket", "logo": "Logo (pour le ticket)",
+    "languageSection": "Langue de l’interface", "defaultLanguage": "Langue par défaut",
+    "printerSection": "Imprimante", "printerMode": "Mode d’impression",
+    "windowsMode": "Imprimante système (Windows / macOS)", "escposMode": "ESC/POS (USB direct)",
+    "printerDevice": "Imprimante", "noPrinters": "Aucune imprimante détectée — branchez-la puis cliquez sur Actualiser",
+    "refreshPrinters": "Actualiser la liste", "testPrint": "Imprimer un ticket de test",
+    "testOk": "Ticket de test envoyé à l’imprimante", "testFail": "Test impossible : {{error}}",
+    "backupSection": "Sauvegarde des données", "backupAuto": "Sauvegarde automatique au démarrage (7 dernières)",
+    "backupNow": "Sauvegarder maintenant", "backupExport": "Exporter vers un dossier",
+    "backupDone": "Sauvegarde créée", "backupList": "Sauvegardes disponibles",
+    "restore": "Restaurer", "restoreNote": "La restauration remplace toutes les données actuelles. Le programme redémarra.",
+    "dataSection": "Données locales", "dataPath": "Dossier des données", "version": "Version",
+    "openFolder": "Ouvrir le dossier", "restart": "Redémarrer",
+    "save": "Enregistrer les paramètres", "escposNote": "Installez le pilote de votre imprimante (Windows ou macOS) puis choisissez le mode Imprimante système."
+  }
+}

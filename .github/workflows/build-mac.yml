@@ -1,0 +1,42 @@
+name: Build macOS installer
+
+# Optionnel : construit les .dmg/.zip sur un Mac sans avoir de Mac chez soi.
+# GitHub → onglet Actions → "Build macOS installer" → Run workflow,
+# puis télécharger les artifacts EspressoShot-mac / EspressoShot-mac-zip.
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build-mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build macOS (.dmg + .zip, x64 + arm64)
+        run: npm run build:mac
+
+      - name: Upload .dmg
+        uses: actions/upload-artifact@v4
+        with:
+          name: EspressoShot-mac-dmg
+          path: dist/*.dmg
+          if-no-files-found: error
+
+      - name: Upload .zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: EspressoShot-mac-zip
+          path: dist/*.zip
+          if-no-files-found: error

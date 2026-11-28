@@ -1,0 +1,99 @@
+{
+  "app": { "name": "إسبرسو شوت", "subtitle": "إدارة مقهى · بدون إنترنت" },
+  "nav": {
+    "pos": "الكاشير", "products": "المنتجات", "categories": "الفئات",
+    "orders": "الطلبات", "report": "تقرير اليوم", "settings": "الإعدادات"
+  },
+  "common": {
+    "add": "إضافة", "edit": "تعديل", "delete": "حذف", "save": "حفظ",
+    "cancel": "إلغاء", "close": "إغلاق", "confirm": "تأكيد", "search": "بحث",
+    "all": "الكل", "active": "نشط", "inactive": "غير نشط", "loading": "جار التحميل…",
+    "none": "لا شيء", "print": "طباعة", "reprint": "إعادة الطباعة", "view": "عرض",
+    "name": "الاسم", "notes": "ملاحظة", "price": "السعر", "image": "الصورة", "category": "الفئة",
+    "quantity": "الكمية", "total": "المجموع", "date": "التاريخ", "number": "رقم", "status": "الحالة",
+    "actions": "الإجراءات", "dh": "درهم", "back": "رجوع", "refresh": "تحديث",
+    "export": "تصدير", "restore": "استعادة", "test": "اختبار", "language": "اللغة",
+    "error": "خطأ", "success": "نجاح", "yes": "نعم", "no": "لا", "optional": "اختياري",
+    "saved": "تم الحفظ بنجاح", "deleted": "تم الحذف", "created": "تمت الإضافة", "updated": "تم التعديل"
+  },
+  "pos": {
+    "title": "الكاشير", "subtitle": "اختر المنتجات ثم أكّد الطلب",
+    "search": "ابحث عن منتج…", "allCategories": "الكل",
+    "cart": "السلة", "emptyCart": "السلة فارغة", "emptyCartHint": "انقر على منتج لإضافته",
+    "clear": "تفريغ", "note": "ملاحظة على الطلب", "notePlaceholder": "مثال: بدون سكر، للخذ معك…",
+    "validate": "تأكيد وطباعة", "processing": "جار المعالجة…",
+    "orderCreated": "تم تسجيل الطلب {{number}} وطباعة التذكرة",
+    "orderSavedPrintFailed": "تم تسجيل الطلب {{number}} — تعذّرت الطباعة، استخدم «إعادة الطباعة» في الطلبات",
+    "noProducts": "لا توجد منتجات. أضف منتجات من صفحة «المنتجات».", "addFirst": "إضافة منتج",
+    "itemsCount": "{{count}} منتج(ات)", "remove": "إزالة",
+    "preview": "معاينة التذكرة", "previewTitle": "معاينة قبل الطباعة",
+    "previewPrint": "طباعة مباشرة", "previewClose": "إغلاق دون طباعة",
+    "previewDelete": "إلغاء هذا الطلب", "previewSaved": "تم تسجيل الطلب {{number}} — غير مطبوع",
+    "previewPrintFail": "تم تسجيل الطلب لكن تعذّرت الطباعة: {{error}}"
+  },
+  "products": {
+    "title": "المنتجات", "subtitle": "أدر قائمة مقهوك",
+    "new": "منتج جديد", "edit": "تعديل المنتج",
+    "nameFr": "الاسم (فرنسية)", "nameAr": "الاسم (عربية)",
+    "descFr": "الوصف (فرنسية)", "descAr": "الوصف (عربية)",
+    "price": "السعر (درهم)", "category": "الفئة", "noCategory": "بدون فئة",
+    "image": "صورة المنتج", "imageHint": "JPG أو PNG أو WebP — يتم تصغيرها تلقائياً",
+    "active": "المنتج متوفر", "search": "ابحث عن منتج…",
+    "empty": "لا توجد منتجات حالياً",
+    "deleteTitle": "حذف المنتج", "deleteMsg": "حذف « {{name}} »؟ سيتم الاحتفاظ بسجل الطلبات.",
+    "deleteDone": "تم تعطيل المنتج", "hardDeleteDone": "تم حذف المنتج",
+    "unassigned": "بدون فئة"
+  },
+  "categories": {
+    "title": "الفئات", "subtitle": "نظّم قائمة الطعام",
+    "new": "فئة جديدة", "edit": "تعديل الفئة",
+    "nameFr": "الاسم (فرنسية)", "nameAr": "الاسم (عربية)", "image": "الصورة / الأيقونة",
+    "sort": "ترتيب العرض", "active": "الفئة ظاهرة",
+    "productsCount": "{{count}} منتج(ات)", "empty": "لا توجد فئات حالياً",
+    "deleteTitle": "حذف الفئة",
+    "deleteMsgDeactivate": "تحتوي « {{name}} » على {{count}} منتج(ات). ماذا تريد أن تفعل؟",
+    "deleteMsgSimple": "حذف الفئة « {{name}} »؟",
+    "deactivate": "تعطيل (مع المنتجات)", "moveTo": "نقل المنتجات إلى",
+    "moveAndDelete": "نقل وحذف", "chooseTarget": "اختر فئة الوجهة",
+    "deleted": "تم حذف الفئة", "deactivated": "تم تعطيل الفئة"
+  },
+  "orders": {
+    "title": "الطلبات", "subtitle": "السجل وإعادة طباعة التذاكر",
+    "from": "من", "to": "إلى", "search": "الرقم أو الملاحظة…", "empty": "لا توجد طلبات في هذه الفترة",
+    "detail": "تفاصيل الطلب", "items": "المنتجات", "payment": "الدفع",
+    "cash": "نقداً", "printed": "مطبوع", "notPrinted": "غير مطبوع",
+    "note": "ملاحظة", "reprintOk": "تمت إعادة طباعة التذكرة", "reprintFail": "تعذّرت الطباعة",
+    "count": "{{count}} طلب(ات)", "totalPeriod": "مجموع الفترة",
+    "cancel": "إلغاء", "restore": "استعادة", "delete": "حذف",
+    "cancelled": "ملغي", "cancelConfirm": "إلغاء الطلب {{number}}؟ لن يُحتسب في تقرير اليوم.",
+    "deleteConfirm": "حذف الطلب {{number}} نهائياً؟ لا يمكن التراجع.",
+    "cancelDone": "تم إلغاء الطلب", "restoreDone": "تمت استعادة الطلب", "deleteDone": "تم حذف الطلب",
+    "preview": "معاينة التذكرة", "hideCancelled": "إخفاء الملغاة"
+  },
+  "report": {
+    "title": "تقرير اليوم", "subtitle": "متابعة الكاشير والمبيعات",
+    "sales": "مبيعات اليوم", "orders": "الطلبات", "average": "متوسط الطلب",
+    "cash": "نقداً", "top": "الأكثر مبيعاً", "hourly": "المبيعات حسب الساعة",
+    "ordersList": "طلبات اليوم", "noData": "لا توجد مبيعات لهذا اليوم",
+    "print": "طباعة التقرير", "printOk": "تمت طباعة التقرير", "printFail": "تعذّرت الطباعة",
+    "qty": "العدد", "today": "اليوم", "cancelled": "{{count}} طلب(ات) ملغي(ة) مستبعد(ة)"
+  },
+  "settings": {
+    "title": "الإعدادات", "subtitle": "المقهى والطابعة والنسخ الاحتياطي",
+    "shopSection": "معلومات المقهى", "shopName": "اسم المقهى", "address": "العنوان",
+    "phone": "الهاتف", "footer": "رسالة التذكرة", "logo": "الشعار (للتذكرة)",
+    "languageSection": "لغة الواجهة", "defaultLanguage": "اللغة الافتراضية",
+    "printerSection": "الطابعة", "printerMode": "وضع الطباعة",
+    "windowsMode": "طابعة النظام (ويندوز / ماك)", "escposMode": "ESC/POS (USB مباشر)",
+    "printerDevice": "الطابعة", "noPrinters": "لا توجد طابعة — صلها ثم اضغط تحديث القائمة",
+    "refreshPrinters": "تحديث القائمة", "testPrint": "طباعة تذكرة اختبار",
+    "testOk": "تم إرسال تذكرة الاختبار للطابعة", "testFail": "تعذّر الاختبار: {{error}}",
+    "backupSection": "نسخ البيانات احتياطياً", "backupAuto": "نسخ تلقائي عند التشغيل (آخر 7)",
+    "backupNow": "نسخ الآن", "backupExport": "تصدير إلى مجلد",
+    "backupDone": "تم إنشاء النسخة الاحتياطية", "backupList": "النسخ المتوفرة",
+    "restore": "استعادة", "restoreNote": "الاستعادة تستبدل كل البيانات الحالية. سيعاد تشغيل البرنامج.",
+    "dataSection": "البيانات المحلية", "dataPath": "مجلد البيانات", "version": "الإصدار",
+    "openFolder": "فتح المجلد", "restart": "إعادة التشغيل",
+    "save": "حفظ الإعدادات", "escposNote": "ثبّت تعريف الطابعة على ويندوز أو ماك ثم اختر وضع طابعة النظام."
+  }
+}
